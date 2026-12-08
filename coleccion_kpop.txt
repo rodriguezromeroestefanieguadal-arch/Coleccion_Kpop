@@ -1,0 +1,5 @@
+1|Jungkook|BTS|2013|Seven
+2|Jimin|BTS|2013|Who
+3|Nayeon|TWICE|2015|Pop!
+4|Felix|Stray Kids|2018|Deep End
+5|Lisa|BLACKPINK|2016|Money
